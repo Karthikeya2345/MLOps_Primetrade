@@ -1,0 +1,49 @@
+2026-04-22 18:19:50,161 - INFO - Job started
+2026-04-22 18:19:50,161 - INFO - Input file: data.csv
+2026-04-22 18:19:50,161 - INFO - Config file: config.yaml
+2026-04-22 18:19:50,161 - INFO - Output file: metrics.json
+2026-04-22 18:19:50,162 - INFO - CLI and logging setup successful
+2026-04-22 18:19:50,162 - INFO - Job finished in 1 ms
+2026-04-22 18:23:38,285 - INFO - Job started
+2026-04-22 18:23:38,623 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 18:23:38,624 - INFO - Job finished in 338 ms
+2026-04-22 18:27:16,155 - INFO - Job started
+2026-04-22 18:27:16,181 - ERROR - Missing config key: version
+2026-04-22 18:29:27,847 - INFO - Job started
+2026-04-22 18:29:27,848 - ERROR - Missing config key: version
+2026-04-22 18:30:18,206 - INFO - Job started
+2026-04-22 18:30:18,207 - ERROR - Missing config key: version
+2026-04-22 18:33:15,453 - INFO - Job started
+2026-04-22 18:33:15,455 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 18:33:15,498 - ERROR - Missing required column: close
+2026-04-22 18:40:11,675 - INFO - Job started
+2026-04-22 18:40:11,677 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 18:40:11,707 - ERROR - Missing required column: close
+2026-04-22 18:44:54,312 - INFO - Job started
+2026-04-22 18:44:54,313 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 18:44:54,339 - INFO - Rows loaded: 10000
+2026-04-22 18:44:54,340 - INFO - Job finished in 28 ms
+2026-04-22 18:46:51,964 - INFO - Job started
+2026-04-22 18:46:51,965 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 18:46:51,983 - INFO - Rows loaded: 10000
+2026-04-22 18:46:51,993 - INFO - Rolling mean computed
+2026-04-22 18:46:52,007 - INFO - Signal generated
+2026-04-22 18:46:52,007 - INFO - Job finished in 42 ms
+2026-04-22 19:15:10,069 - INFO - Job started
+2026-04-22 19:15:10,069 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 19:15:10,087 - INFO - Rows loaded: 10000
+2026-04-22 19:15:10,095 - INFO - Rolling mean computed
+2026-04-22 19:15:10,108 - INFO - Signal generated
+2026-04-22 19:15:10,109 - INFO - Job finished in 40 ms
+2026-04-22 19:19:23,926 - INFO - Job started
+2026-04-22 19:19:23,926 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 19:19:23,943 - INFO - Rows loaded: 10000
+2026-04-22 19:19:23,944 - INFO - Rolling mean computed
+2026-04-22 19:19:23,947 - INFO - Signal generated
+2026-04-22 19:19:23,950 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 22, 'seed': 42, 'status': 'success'}
+2026-04-22 19:20:25,196 - INFO - Job started
+2026-04-22 19:20:25,197 - INFO - Config loaded: seed=42, window=5, version=v1
+2026-04-22 19:20:25,215 - INFO - Rows loaded: 10000
+2026-04-22 19:20:25,216 - INFO - Rolling mean computed
+2026-04-22 19:20:25,219 - INFO - Signal generated
+2026-04-22 19:20:25,220 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 23, 'seed': 42, 'status': 'success'}
